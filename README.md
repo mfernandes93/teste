@@ -1,13 +1,9 @@
-Preciso alinhar alguns pontos para a construção do método no Mobius:
+Boa tarde, blz?
 
-Estrutura definitiva do payload, incluindo os campos, tipos e obrigatoriedade.
+Peguei uma amostra das demandas de 2026 e fiz uma query aqui pra levantar todos os campos diferentes que já tiveram algum preenchimento no Mobius, pra ter uma ideia dos dados que temos disponíveis.
 
-Qual identificador devemos enviar no requisicaoId.
+Comparando com o body que você mandou, achei boa parte das informações. Algumas vou precisar tratar aqui pra ficar no formato de vocês, mas outras, como os dados de residência fiscal, não consegui encontrar.
 
-Se os valores de passo e ordem serão fixos para o nosso fluxo.
+Consegue me passar quais campos são obrigatórios? Pra gente entender o que realmente precisa enviar e o que pode ficar de fora.
 
-Como será realizado o tratamento de erros caso algum dado enviado esteja incorreto.
-
-A validação dos dados será retornada na própria resposta do POST ou o processamento será assíncrono, sendo necessário consultar outro endpoint para obter o status e eventuais erros?
-
-Caso exista um endpoint de consulta, qual identificador devemos utilizar e qual será a estrutura de retorno?
+Sobre ser assíncrono, não tem problema. Só preciso entender como vou saber aqui no Mobius se deu tudo certo com os dados que mandei ou se deu algum erro lá do lado de vocês. Teria alguma rota pra eu consultar isso depois?
